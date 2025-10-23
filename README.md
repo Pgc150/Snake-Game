@@ -1,16 +1,70 @@
-# React + Vite
+# 🐍 Snake Game (React + TailwindCSS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple, fun Snake Game built using **React** and **TailwindCSS**.  
+The snake moves automatically, eats food to grow longer, and the score increases with each bite.  
+Game ends when the snake hits a wall or itself.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- Classic snake movement with arrow keys  
+- Auto movement using React state updates  
+- Collision detection (walls & self)  
+- Score tracking  
+- Restart option  
+- Responsive grid UI with TailwindCSS
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🧠 How It Works
+- The snake’s body is stored as a list of coordinates.  
+- Every few milliseconds, the snake moves one step in its current direction.  
+- When it eats food:
+  - The snake grows longer.
+  - A new random food is generated.
+  - The score increases.
+- If it hits the wall or itself → Game Over.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies Used
+- **React.js** – UI logic & state management  
+- **TailwindCSS** – Styling and layout  
+- **JavaScript (ES6)** – Game logic  
+
+---
+
+## ▶️ Run Locally
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/snake-game.git
+
+# Go to the project directory
+cd snake-game
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+***********************************************************************************
+
+
+💡 Learnings
+
+Managing game state and intervals using React hooks (useState, useEffect)
+
+Handling keyboard events for movement
+
+Implementing grid-based animations
+
+Applying conditional rendering with TailwindCSS
+
+<img width="1887" height="870" alt="image" src="https://github.com/user-attachments/assets/2715ca65-e62f-48b4-b89e-f1c9eac1d850" />
+
+
+
+
+
+
+
